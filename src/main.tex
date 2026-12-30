@@ -1,0 +1,129 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% FILE    : main.tex
+% AUTHOR  : (C) Copyright 2026 by Peter Chapin
+% SUBJECT : Master document for "The Dunari"
+%
+% Send comments or bug reports to:
+%
+%       Peter Chapin
+%       258 Whitewater Circle
+%       Williston, VT 05495
+%       peter@pchapin.org
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%+++++++++++++++++++++++++++++++++
+% Preamble and global declarations
+%+++++++++++++++++++++++++++++++++
+\documentclass[12pt]{scrbook}
+
+% -------------------------------------------------
+% LuaLaTeX-specific packages and font configuration
+% -------------------------------------------------
+\usepackage{fontspec}  % Enables OpenType font selection
+
+% Choose a readable serif font for body text.
+\setmainfont{EB Garamond}
+
+% ------------------
+% Layout and spacing
+% ------------------
+\usepackage[margin=1.25in]{geometry}  % Slightly generous margins for readability
+\usepackage{setspace}
+\doublespacing%
+
+% Optional: uncomment to suppress paragraph indentation and add vertical spacing
+%\setlength{\parindent}{0pt}
+%\setlength{\parskip}{1.5ex plus 0.5ex minus 0.5ex}
+
+% -----------------------
+% Hyperlinks and metadata
+% -----------------------
+\usepackage[hidelinks]{hyperref}  % Avoids colored or boxed links
+
+% ---------------------------
+% Header/footer customization
+% ---------------------------
+\pagestyle{myheadings}
+\markboth{}{}  % Removes chapter titles from page headers
+
+% --------------------------
+% Chapter/section formatting
+% --------------------------
+\setcounter{secnumdepth}{-1}  % Disable automatic numbering of chapters/sections
+
+% ---------------
+% Custom commands
+% ---------------
+\newcommand{\alien}[1]{\textit{#1}}  % Alien language terms
+\newcommand{\e}[1]{\textit{#1}}      % English in dialogue
+
+% Obsolete. Replace with \scene (see below).
+\newcommand{\spacebreak}{%
+  \vspace{1.0em}%
+  \centerline{\textasteriskcentered\hspace{1em}\textasteriskcentered\hspace{1em}\textasteriskcentered}%
+  \vspace{1.0em}%
+}
+
+\usepackage{needspace}
+\newcommand{\scene}{%
+  \needspace{3\baselineskip}   % Prevents breaks from being orphaned.
+  \vspace{0.5em}
+  \begin{center}
+    \textasteriskcentered\quad\textasteriskcentered\quad\textasteriskcentered%
+  \end{center}
+  \vspace{0.5em}
+}
+
+
+%++++++++++++++++++++
+% The document itself
+%++++++++++++++++++++
+\begin{document}
+
+%-----------------------
+% Title page information
+%-----------------------
+\title{The Dunari\\DRAFT}
+\author{Peter Chapin}
+\date{Generated: \today}
+\maketitle
+
+\input{Prologue}
+
+\part{Arrival}
+\input{002}
+\input{003}
+\input{005}
+\input{007}
+\input{011}
+\input{013}
+\input{017}
+\input{019}
+\input{023}
+\input{029}
+
+\part{Teacher}
+\input{031}
+\input{037}
+\input{041}
+\input{043}
+\input{047}
+\input{053}
+\input{059}
+\input{061}
+\input{067}
+\input{071}
+
+\part{Jahelle}
+\input{073}
+\input{079}
+\input{083}
+\input{089}
+\input{097}
+\input{101}
+\input{103}
+\input{107}
+
+\input{Epilogue}
+
+\end{document}
