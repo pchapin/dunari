@@ -1,14 +1,9 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % FILE    : main.tex
-% AUTHOR  : (C) Copyright 2026 by Peter Chapin
-% SUBJECT : Master document for "The Dunari"
+% AUTHOR  : (C) Copyright 2027 by Peter Chapin
+% SUBJECT : Main document for "The Dunari"
 %
-% Send comments or bug reports to:
-%
-%       Peter Chapin
-%       258 Whitewater Circle
-%       Williston, VT 05495
-%       peter@pchapin.org
+% Send comments or bug reports to: peter@pchapin.org
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %+++++++++++++++++++++++++++++++++
@@ -80,13 +75,41 @@
 %++++++++++++++++++++
 \begin{document}
 
-%-----------------------
-% Title page information
-%-----------------------
-\title{The Dunari\\DRAFT}
+\frontmatter
+
+%-----------
+% Title page
+%-----------
+\title{The Dunari}
 \author{Peter Chapin}
 \date{Generated: \today}
 \maketitle
+
+% --------------
+% Copyright page
+% --------------
+\begingroup
+\thispagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{\baselineskip}
+\null\vfill
+
+\textit{The Dunari}
+
+Copyright \textcopyright\ 2026 Peter Chapin
+
+Revision: \IfFileExists{revision.tex}{\input{revision}}{local draft}
+
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License.
+To view a copy of this license, visit \url{https://creativecommons.org/licenses/by-sa/4.0/}.
+
+The latest version of this book is available at
+\url{https://pchapin.github.io/dunari/dunari.pdf}.
+
+\clearpage
+\endgroup
+
+\mainmatter
 
 \input{Prologue}
 

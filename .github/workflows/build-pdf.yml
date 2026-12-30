@@ -19,6 +19,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - name: Record revision
+        run: git log -1 --date=short --format='%h, %cd' > src/revision.tex
+
       - name: Compile LaTeX
         uses: xu-cheng/latex-action@v4
         with:
