@@ -3,12 +3,18 @@ name: Build and publish PDF
 on:
   push:
     branches: [main]
+    paths:
+      - 'src/**'
+      - '.github/workflows/build-pdf.yml'
   pull_request:
-  workflow_dispatch:        # adds a manual "Run workflow" button
+    paths:
+      - 'src/**'
+      - '.github/workflows/build-pdf.yml'
+  workflow_dispatch:
 
 env:
-  ROOT: src/main            # main file, without the .tex extension
-  PDF_NAME: dunari.pdf      # published file name
+  ROOT: src/main
+  PDF_NAME: dunari.pdf
 
 permissions:
   contents: read
