@@ -36,6 +36,8 @@ Appropriate extensions and settings for those extensions are stored in this repo
 
 GitHub Copilot is disabled for LaTeX files but enabled for Markdown files, as configured in the `.vscode/settings.json` file. This prevents AI inteference in the main story files, but still allows assistance when working on notes and other Markdown content.
 
+There is a task defined that extracts TODO items from the LaTeX source and presents them in the Problems view. Use "Tasks: Run Task > List TODOs" from the Command Palette to run it. Open the Problems view using the View menu. This isn't a live list. If you add or remove TODO items, you will need to run the task again to update the list.
+
 ## Building
 
 Install a LaTeX distribution. I use TeX Live on both macOS and Windows. I build the document with LuaLaTeX, although I don't think I'm using any LuaLaTeX-specific features at this time. I suspect the document will build with regular pdfLaTeX as well. Do the build in the `src` folder by compiling `main.tex`. As usual, it is recommended to run the build multiple times (three is ideal) to ensure a consistent table of contents.

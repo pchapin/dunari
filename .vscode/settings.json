@@ -1,4 +1,5 @@
 {
+  // The GitHub Copilot settings could probably be moved to the file-type specific settings below.
   "github.copilot.enable": {
     "latex": false,
     "markdown": true
@@ -14,5 +15,14 @@
       "ENGLISH_WORD_REPEAT_BEGINNING_RULE",
       "PROFANITY"
     ]
+  },
+  "[latex]": {
+  "editor.wordWrap": "off",
+  "editor.rulers": [100]
+  // The Rewrap extension wraps at ruler lines, if they are specified.
+  // "rewrap.wrappingColumn": 100
+  },
+  "[markdown]": {
+    "editor.wordWrap": "on"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "List TODOs",
+      "type": "process",
+      "command": "git",
+      "args": [
+        "--no-pager", "grep", "--no-color", "--untracked",
+        "-n", "--column", "-E", "%.*TODO", "--", "*.tex"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "never" },
+      "problemMatcher": {
+        "owner": "latex-todo",
+        "source": "TODO",
+        "severity": "info",
+        "fileLocation": ["relative", "${workspaceFolder}"],
+        "pattern": {
+          "regexp": "^(.+?):(\\d+):(\\d+):\\s*(.*)$",
+          "file": 1, "line": 2, "column": 3, "message": 4
+        }
+      }
+    }
+  ]
+}
