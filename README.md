@@ -30,6 +30,8 @@ The `src/ATTIC` folder contains blobs of text that I once considered for inclusi
 
 Install a LaTeX distribution. I use TeX Live on both macOS and Windows. I build the document with LuaLaTeX, although I don't think I'm using any LauLaTeX-specific features at this time. I suspect the document will build with regular pdfLaTeX as well. Do the build in the `src` folder by compiling `main.tex`. As usuall, it is recommended to run the build multiple times (three is ideal) to ensure a consistent table of contents.
 
+Note that, depending on precisely how you installed your LaTeX distribution, you may need to install some additonal packages before the document will build successfully. In particular, the document uses EB Garamond fonts, which may require installing the `ebgaramond` package.
+
 ## Questions
 
 
