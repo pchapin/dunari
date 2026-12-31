@@ -1,7 +1,18 @@
 {
   "github.copilot.enable": {
     "latex": false,
-    "plaintext": false,
-    "*": true
+    "markdown": true
+  },
+  "latex-workshop.latex.autoBuild.run": "never",
+  "ltex.language": "en-US",
+  "ltex.checkFrequency": "manual",
+  "ltex.additionalRules.enablePickyRules": false,
+  "ltex.diagnosticSeverity": "hint",
+  "ltex.disabledRules": {
+    "en-US": [
+      "SENTENCE_FRAGMENT",
+      "ENGLISH_WORD_REPEAT_BEGINNING_RULE",
+      "PROFANITY"
+    ]
   }
 }

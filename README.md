@@ -16,19 +16,29 @@ I use Emacs with the AUCTeX extension and Visual Studio Code with the LaTeX Work
 
 Markdown files are formatted using soft line wrapping. This means that entire paragraphs are stored as single lines in the file, with the editor configured to wrap lines visually rather than inserting hard line breaks. LaTeX files are formatted with hard line breaks using a wrap width of 100 columns. Editors should be configured accordingly.
 
-One consequence of this line wrapping policy is that rewrapping a paragraph in a Markdown file will not alter the underlying file. In contrast, rewrapping a paragraph in a LaTeX file will change the line breaks in the file itself, which can cause excessive diffs in version control. There may be value in reviewing this line wrapping policy in the future and reformatting the corpus of LaTeX files.
+One consequence of this line wrapping policy is that rewrapping a paragraph in a Markdown file is a display artifact with no effect on the underlying file. In contrast, rewrapping a paragraph in a LaTeX file will change the line breaks in the file itself, which can cause excessive diffs in version control. There may be value in reviewing this LaTeX line wrapping policy in the future and reformatting the corpus of LaTeX files.
 
 The story files are in LaTeX format in the `src` folder. The main document is `main.tex`. The numbered files are the individual chapters. They are combined with the main document via LaTeX `\input` commands.
 
-The `NOTES` folder contains various notes in Markdown format about the world and the characters. These are notes I created for my own information, mostly long after the arc of the story was already well formed. They could potentially be used to deepen the backstory and refine each character's thoughts and behaviors.
+The `NOTES` folder contains various notes in Markdown format about the world and the characters. These are notes I created for my own information, mostly long after the arc of the story was already well-formed. They could potentially be used to deepen the backstory and refine each character's thoughts and behaviors.
 
 This story itself was written in a "pantser" style, i.e., by the seat of my pants. This means I did not initially create a coherent plan for the plot or a deep understanding of the world or the characters. Instead, I wrote fragments of the story and let it develop organically. There are places where certain pieces don't fit together smoothly because of this, although overall the final story hangs together surprisingly well.
 
 The `src/ATTIC` folder contains blobs of text that I once considered for inclusion in the story but ultimately removed. Because the story was created without much planning, the attic contains many fragments of completely different lines of development. They are in various states of completeness and consistency. I retain them in case I want to restore some of that material to the story in the future. The text in the attic can also provide an interesting historical perspective on the evolution of the story or ideas for story variations.
 
+### Emacs
+
+TODO: Finish me!
+
+### Visual Studio Code
+
+Appropriate extensions and settings for those extensions are stored in this repository in the `.vscode` folder. Opening this repository in Visual Studio Code will automatically suggest installing the recommended extensions and apply the stored settings. The LTeX+ grammar checker is configured non-aggressively to find obvious grammatical errors without (hopefully!) interfering with the creative writing style of the work. Dictionary words can be added as needed to avoid false positives, and they are stored in the repository.
+
+GitHub Copilot is disabled for LaTeX files but enabled for Markdown files, as configured in the `.vscode/settings.json` file. This prevents AI inteference in the main story files, but still allows assistance when working on notes and other Markdown content.
+
 ## Building
 
-Install a LaTeX distribution. I use TeX Live on both macOS and Windows. I build the document with LuaLaTeX, although I don't think I'm using any LauLaTeX-specific features at this time. I suspect the document will build with regular pdfLaTeX as well. Do the build in the `src` folder by compiling `main.tex`. As usuall, it is recommended to run the build multiple times (three is ideal) to ensure a consistent table of contents.
+Install a LaTeX distribution. I use TeX Live on both macOS and Windows. I build the document with LuaLaTeX, although I don't think I'm using any LuaLaTeX-specific features at this time. I suspect the document will build with regular pdfLaTeX as well. Do the build in the `src` folder by compiling `main.tex`. As usual, it is recommended to run the build multiple times (three is ideal) to ensure a consistent table of contents.
 
 Note that, depending on precisely how you installed your LaTeX distribution, you may need to install some additonal packages before the document will build successfully. In particular, the document uses EB Garamond fonts, which may require installing the `ebgaramond` package.
 
